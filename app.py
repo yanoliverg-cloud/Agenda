@@ -90,7 +90,7 @@ def login():
 
         if usuario and usuario[3] == senha:
 
-            session["usuario"] = usuario[0]
+            session["usuario"] = usuario[1]
 
             return redirect("/")
 
